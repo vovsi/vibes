@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Vibes</title>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="zone" aria-live="polite"></div>
+    <p id="hint" role="status" hidden>
+      Браузер не захватил курсор. Кликните по игре.
+      <small></small>
+    </p>
+    <main id="menu">
+      <nav id="scenes" aria-label="Сцены"></nav>
+      <dl>
+        <div><dt>WASD</dt><dd>идти</dd></div>
+        <div><dt>Shift</dt><dd>быстрее</dd></div>
+        <div><dt>Пробел</dt><dd>прыжок</dd></div>
+        <div><dt>ПКМ или Z</dt><dd>зум, сила — колесом</dd></div>
+        <div><dt>Esc</dt><dd>меню</dd></div>
+      </dl>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

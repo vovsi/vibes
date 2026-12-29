@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    ports:
+      - "${VIBES_PORT:-8088}:80"
+    restart: unless-stopped
