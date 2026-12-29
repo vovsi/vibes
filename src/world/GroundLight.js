@@ -1,8 +1,8 @@
 import * as THREE from 'three';
 
 /**
- * Moonlight "baked" onto the ground around the player: San Andreas had no dynamic shadows
- * for its trees either, the darkness under them was part of the map.
+ * Moonlight "baked" onto the ground around the player: trees cast no dynamic
+ * shadows, the darkness under them is part of the ground lighting.
  */
 export class GroundLight {
   constructor(env, { size = 192, texel = 0.7, strength = 0.7 } = {}) {

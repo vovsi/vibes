@@ -1,6 +1,6 @@
 # vibes
 
-A first-person 3D world in the style of GTA San Andreas, split into separate scenes.
+A first-person 3D world, split into separate scenes.
 
 ## Run with Docker
 

@@ -17,8 +17,8 @@ const BLUR_FS = /* glsl */`
   }
 `;
 
-// San Andreas grades the frame by multiplying it with two time-of-day colours and adding
-// a blurred copy on top; the same is done here.
+// Grades the frame by multiplying it with a time-of-day colour filter and adding
+// a blurred copy on top.
 const GRADE_FS = /* glsl */`
   varying vec2 vUv;
   uniform sampler2D tScene;
